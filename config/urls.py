@@ -20,5 +20,7 @@ from leaderboard import views
 
 urlpatterns = [
     path('admin/', admin.site.urls),
-    path('players', views.add_player)
+    path('players', views.add_player),
+    path('points', views.get_points)
+    
 ]

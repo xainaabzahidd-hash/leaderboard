@@ -1,4 +1,4 @@
-from django.db import models
+from django.db import models # models = module (technically a package)
 
 # `models` is a module in django.db
 # `Model` and `CharField` are classes inside it
@@ -10,7 +10,8 @@ from django.db import models
 #     username varchar(100) unique not null
 # );
 class Player(models.Model):  # each Model subclass maps to a table
-    # CharField instance = a varchar column
+    # models.CharField = class, CharField(...) = instance of it
+    # that instance describes the column: varchar(100), unique
     username = models.CharField(max_length=100, unique=True)
 
 
